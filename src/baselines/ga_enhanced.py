@@ -1,21 +1,3 @@
-"""
-Enhanced GA for EVRP-TW.
-
-Main differences from ga_baseline:
-    1. Feasibility-aware penalty fitness.
-    2. Feasibility-aware best solution selection.
-    3. Simple EV battery repair by inserting charging stations.
-    4. Time-window-oriented initialization.
-    5. Greedy route splitting with capacity and battery awareness.
-
-The solver keeps the same public interface expected by the experiment scripts:
-
-    solve_ga_enhanced(instance, seed=None, population_size=80, generations=80)
-
-The returned object is a Solution with routes, where each route is represented
-as a sequence of node ids.
-"""
-
 from __future__ import annotations
 
 import math
